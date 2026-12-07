@@ -54,6 +54,11 @@ git push
 git push --set-upstream origin <nome da branch>
 ```
 
+# Baixar atualizações
+```
+git pull
+```
+
 # Clonar repositório
 ```
 git clone <link>
